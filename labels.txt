@@ -1,0 +1,3 @@
+0 cohete
+1 tranbordador
+2 satellite
